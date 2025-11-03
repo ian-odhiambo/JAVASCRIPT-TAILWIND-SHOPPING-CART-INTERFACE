@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grocery Marker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="min-h-screen bg-blue-950 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl p-6 w-full max-w-md">
+      <!-- Header -->
+      <div class="text-center mb-8">
+        <h1 class="text-3xl font-bold text-cyan-700 mb-2">
+          <i class="fas fa-shopping-cart mr-2"></i>Grocery Marker
+        </h1>
+        <p class="text-gray-600">Add items to your shopping list</p>
+      </div>
+
+      <!-- Input Section -->
+      <div class="flex mb-6">
+        <input
+          id="itemInput"
+          class="flex-grow bg-blue-100 p-3 rounded-l-lg border-2 border-blue-300 text-gray-800 placeholder-blue-400 focus:outline-none focus:border-blue-500 transition-colors"
+          type="text"
+          placeholder="Enter grocery item..."
+        />
+        <button
+          id="addButton"
+          class="bg-fuchsia-600 text-white p-3 rounded-r-lg hover:bg-fuchsia-700 transition-colors font-semibold"
+        >
+          <i class="fas fa-plus mr-1"></i> Add
+        </button>
+      </div>
+
+      <!-- List Header -->
+      <div class="mb-4 flex justify-between items-center">
+        <h2 class="text-xl font-semibold text-gray-800">Your Items</h2>
+        <span
+          id="itemCount"
+          class="bg-amber-500 text-white px-2 py-1 rounded-full text-sm"
+          >0 items</span
+        >
+      </div>
+
+      <!-- Grocery List -->
+      <div class="bg-amber-50 rounded-lg p-4 mb-6 max-h-80 overflow-y-auto">
+        <ol id="groceryList" class="list-decimal list-inside space-y-3">
+          <!-- Items will be added here dynamically -->
+          <li class="text-gray-500 italic text-center py-4">
+            Your list is empty. Add some items!
+          </li>
+        </ol>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex justify-between">
+        <button
+          id="deleteButton"
+          class="bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition-colors font-semibold flex items-center"
+        >
+          <i class="fas fa-trash mr-2"></i> Clear All
+        </button>
+        <button
+          id="saveButton"
+          class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition-colors font-semibold flex items-center"
+        >
+          <i class="fas fa-save mr-2"></i> Save List
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
